@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#18181b" />
+    <meta
+      name="description"
+      content="Sebuah ucapan ulang tahun dan sepucuk surat untuk Riri."
+    />
+    <meta property="og:title" content="Untuk Riri — 29 Desember" />
+    <meta
+      property="og:description"
+      content="Ada sesuatu yang dibuat khusus untuk hari ulang tahunmu."
+    />
+    <meta property="og:image" content="./assets/riri.PNG:\Users\User\Pictures\Saved Pictures\" />
+    <meta property="og:type" content="website" />
+    <title>Untuk Riri — 29 Desember</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Source+Serif+4:ital,wght@0,350;0,400;0,600;1,350;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="is-locked">
+    <a class="skip-link" href="#main-content">Lewati pembuka</a>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scrollProgress"></span>
+    </div>
+
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient__orb ambient__orb--one"></span>
+      <span class="ambient__orb ambient__orb--two"></span>
+      <span class="ambient__grain"></span>
+    </div>
+
+    <section class="intro" id="intro" aria-labelledby="introTitle">
+      <div class="intro__topline">
+        <span>Pesan pribadi</span>
+        <span>29 · 12</span>
+      </div>
+
+      <div class="intro__layout">
+        <div class="intro__portrait" aria-hidden="true">
+          <span class="portrait-card portrait-card--back"></span>
+          <span class="portrait-card portrait-card--middle"></span>
+          <figure class="portrait-card portrait-card--front">
+            <img
+              src="./assets/riri.PNG"
+              width="720"
+              height="720"
+              alt=""
+              fetchpriority="high"
+            />
+            <figcaption>for your day</figcaption>
+          </figure>
+          <svg class="intro__scribble" viewBox="0 0 96 78" fill="none">
+            <path d="M7 65C24 11 63 3 86 18C103 29 76 54 55 38C40 27 51 11 65 7" />
+          </svg>
+        </div>
+
+        <div class="intro__copy">
+          <p class="eyebrow">Untuk Riri</p>
+          <h1 id="introTitle">Ada sesuatu<br />untuk <em>Riri.</em></h1>
+          <p class="intro__lead">
+            ngga mewah, tapi dibuat pelan-pelan dan sepenuh hati.
+          </p>
+
+          <div class="intro__actions">
+            <button class="button button--primary" id="openExperience" type="button">
+              <span>Buka sekarang</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+            <button class="button button--quiet" id="notReady" type="button">
+              Pelan-pelan dulu
+            </button>
+          </div>
+
+          <p class="intro__reassurance" id="reassurance" aria-live="polite"></p>
+          <p class="intro__audio-note">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 18V5l10-2v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="16" cy="16" r="3" />
+            </svg>
+            Paling pas dibuka dengan suara
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#hero" aria-label="Kembali ke bagian awal">
+        <span>29.12</span>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span>untuk Riri</span>
+      </a>
+
+      <button
+        class="sound-toggle"
+        id="soundToggle"
+        type="button"
+        aria-label="Putar musik"
+        aria-pressed="false"
+      >
+        <span class="sound-toggle__bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span id="soundLabel">Musik</span>
+      </button>
+    </header>
+
+    <main id="main-content" aria-hidden="true" inert>
+      <section class="hero" id="hero" tabindex="-1" aria-labelledby="heroTitle">
+        <div class="hero__index" aria-hidden="true">
+          <span>01</span>
+          <span>04</span>
+        </div>
+
+        <div class="hero__copy reveal">
+          <p class="eyebrow eyebrow--light">Hari ini tentang kamu</p>
+          <h2 id="heroTitle">Happy<br />Birthday, <em>Nuridha Rizkiana.</em></h2>
+          <p class="hero__date">Dua puluh sembilan Desember — aku tau kok hari ulang tahun kamu.</p>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__halo" aria-hidden="true"></div>
+          <figure class="hero__photo">
+            <img
+              src="./assets/riri.PNG"
+              width="720"
+              height="720"
+              alt="Ilustrasi profil Riri dengan rambut merah muda"
+            />
+            <figcaption>
+              <span>Riri</span>
+              <span>29 / 12</span>
+            </figcaption>
+          </figure>
+          <span class="hero__note" aria-hidden="true">a little note for you</span>
+        </div>
+
+        <a class="scroll-cue" href="#prologue">
+          <span>Mulai cerita</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5v14M6 13l6 6 6-6" />
+          </svg>
+        </a>
+      </section>
+
+      <section class="prologue section" id="prologue" aria-labelledby="prologueTitle">
+        <div class="section__number reveal" aria-hidden="true">02</div>
+        <div class="prologue__content">
+          <p class="eyebrow reveal">Satu hari, banyak doa baik</p>
+          <h2 class="display-title reveal" id="prologueTitle">
+            Semoga hidup selalu memperlakukanmu dengan
+            <em>lembut.</em>
+          </h2>
+          <div class="prologue__grid">
+            <p class="prologue__lead reveal">
+              ada orang yang hadir untuk bersamamu,dan mungkin, orang itu adalah aku.
+            </p>
+            <p class="prologue__body reveal">
+              terima kasih banyak ya untuk hari ini, dan untuk semua hari sebelumnya. terima kasih sudah hadir, dan sudah mau menemaniku.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="portrait-break" aria-label="Potret dan pesan singkat">
+        <div class="portrait-break__marquee" aria-hidden="true">
+          <span>today is yours · today is yours · today is yours ·&nbsp;</span>
+          <span>today is yours · today is yours · today is yours ·&nbsp;</span>
+        </div>
+        <div class="portrait-break__layout">
+          <figure class="portrait-break__photo reveal">
+            <img
+              src="./assets/ririy.jpg"
+              width="720"
+              height="720"
+              loading="lazy"
+              alt="Potret ilustrasi Riri"
+            />
+            <span class="portrait-break__tape" aria-hidden="true"></span>
+          </figure>
+          <blockquote class="reveal">
+            <svg viewBox="0 0 56 42" aria-hidden="true">
+              <path d="M2 42V26C2 8 10 0 27 0v9c-8 1-12 5-13 12h11v21H2Zm29 0V26C31 8 39 0 56 0v9c-8 1-12 5-13 12h11v21H31Z" />
+            </svg>
+            <p>
+              “semoga wanita cantik sepertimu selalu 
+              smendapatkan hal-hal yang baik.”
+            </p>
+            <cite>— dari seseorang yang menyukaimu</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="wishes section" aria-labelledby="wishesTitle">
+        <div class="section__heading">
+          <div>
+            <p class="eyebrow reveal">Tiga hal untuk tahun yang baru</p>
+            <h2 class="display-title reveal" id="wishesTitle">
+              Lebih banyak <em>yang baik.</em>
+            </h2>
+          </div>
+          <p class="section__aside reveal">
+            bukan cuma hari ini—semoga doa-doa ini ikut menemani langkahmu
+            setelahnya.
+          </p>
+        </div>
+
+        <div class="wishes__grid">
+          <article class="wish-card reveal">
+            <div class="wish-card__top">
+              <span>01</span>
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 27S5 21 5 12.5A6.5 6.5 0 0 1 16 7.8a6.5 6.5 0 0 1 11 4.7C27 21 16 27 16 27Z" />
+              </svg>
+            </div>
+            <h3>Bahagia</h3>
+            <p>
+              semoga senyummu selalu terjaga dan ada banyak alasan baru untuk
+              tertawa.
+            </p>
+          </article>
+
+          <article class="wish-card wish-card--accent reveal">
+            <div class="wish-card__top">
+              <span>02</span>
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 3v26M3 16h26M7 7l18 18M25 7 7 25" />
+              </svg>
+            </div>
+            <h3>Bertumbuh</h3>
+            <p>
+              semoga harapan yang selama ini kamu simpan, pelan-pelan menemukan
+              jalannya.
+            </p>
+          </article>
+
+          <article class="wish-card reveal">
+            <div class="wish-card__top">
+              <span>03</span>
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 4c2.5 6.4 5.6 9.5 12 12-6.4 2.5-9.5 5.6-12 12-2.5-6.4-5.6-9.5-12-12 6.4-2.5 9.5-5.6 12-12Z" />
+              </svg>
+            </div>
+            <h3>Dikelilingi yang baik</h3>
+            <p>
+              semoga kamu selalu bertemu orang-orang tulus dan hal-hal yang
+              membuat hati tenang.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter" aria-labelledby="letterTitle">
+        <div class="letter-section__intro reveal">
+          <p class="eyebrow eyebrow--light">03 — sepucuk surat</p>
+          <h2 id="letterTitle">Untuk Riri,<br /><em>dengan tulus.</em></h2>
+          <p>
+            kalau sudah siap, baca pelan-pelan. ngga perlu buru-buru sampai
+            halaman terakhir.
+          </p>
+        </div>
+
+        <article class="letter reveal">
+          <div class="letter__meta">
+            <span>Ditulis untuk</span>
+            <strong>Riri</strong>
+            <span>28 Desember · 13.23 </span>
+          </div>
+
+          <div class="letter__body">
+            <p class="letter__salutation">Hai, Riri.</p>
+
+            <p>
+              riri, perempuan yang banyak memberi aku pelajaran
+              berharga. dari apa yang salah dan apa yang benar. dari hal-hal
+              kecil yang mungkin tidak aku sadari, sampai hal-hal yang
+              membuat aku menjadi yang baik.
+            </p>
+
+            <p class="letter__highlight">Happy Birthday, Riri.</p>
+
+            <p>
+              surat ini aku tulis pada tanggal 28 desember, pukul 13.23. jujur, tapi aku tetap
+              berharap surat ini bisa sampai dan dibaca dengan senyuman.
+            </p>
+
+            <p>
+              bertepatan pada tanggal 29 desember, umur riri bertambah satu tahun
+              lagi. semoga di umur yang baru ini segala hal baik ikut
+              bertambah—kebahagiaan, kesehatan, rezeki, dan semoga segala
+              harapan yang selama ini riri simpan pelan-pelan bisa menjadi
+              kenyataan.
+            </p>
+
+            <aside class="letter__pullquote">
+              Semoga senyum riri selalu terjaga, dan semoga hidup selalu
+              memperlakukan riri dengan lembut.
+            </aside>
+
+            <p>
+            </p>
+
+            <p>
+              aku selalu berharap semoga riri dikelilingi orang-orang baik,
+              dipertemukan dengan hal-hal baik, dan dijauhkan dari segala hal
+              yang bisa membuat riri sedih.
+            </p>
+
+            <p>
+              maaf yaa, aku cuman bisa kasih hadiah sederhana kayak gini. ngga
+              seberapa memang, tapi aku menyiapkannya dengan tulus. semoga riri
+              suka.
+            </p>
+
+            <p>
+              aku ngga tau sejauh apa langkah hidup akan bawa kita
+              masing-masing. tapi satu hal yang pasti, aku selalu mendoakan yang
+              terbaikkk untuk riri.
+            </p>
+
+            <p class="letter__highlight">Selamat ulang tahun, Riri.</p>
+
+            <p>
+              di usia kamu yang bertambah ini, aku mau mengucapkan terima kasih untuk semua hal baik yang udah kamu lakukan. 
+              terima kasih udah jadi teman yang selalu ada, yang mau mendengarkan cerita-cerita random, yang selalu support di saat aku lagi down, 
+              dan yang selalu bikin suasana jadi lebih seru cuma dengan kehadiran kamu. kehadiran kamu itu berarti banget, lebih dari yang mungkin kamu sadari.
+            </p>
+
+            <p>
+              aku tahu, sekarang kamu lagi berjuang di dua dunia sekaligus. lagi kuliah,
+              ngejar tugas, ngejar nilai, ngejar masa depanmu. dan sekarang juga lagi KKN,
+               jauh dari rumah, harus adaptasi dengan lingkungan baru, orang-orang baru,
+                dan tanggung jawab yang tidak sedikit. pasti capek, pasti lelah, pasti kadang ingin menyerah.
+                 tapi kamu tetap bertahan, dan itu yang membuat aku semakin kagum sama kamu.
+            </p>
+
+            <p>
+              semoga kuliahmu dilancarkan sampai lulus dengan hasil terbaik. semoga KKN kamu berjalan lancar,
+               program kerjamu berhasil, kamu diterima baik oleh masyarakat, dan pulang membawa banyak pengalaman berharga.
+                semoga semua impian yang kamu simpan dalam diam bisa terwujud satu per satu.
+           </p>
+
+            <p>
+              sesibuk apapun kamu dengan tugas kuliah, secapek apapun kamu dengan kegiatan KKN, 
+               tolong tetap jaga sholat lima waktumu.
+            </p>
+
+            <p>
+              ada satu pesan kecil dari aku untuk tahun ini, kurangin makan seblaknya ya.
+              aku tahu kamu suka banget makanan pedas, tapi tolong jaga kesehatanmu juga.
+               makan pedas boleh sesekali, tapi jangan berlebihan sampai perutmu sakit.
+            </p>
+
+            <p>
+            
+            </p>
+
+            <p>
+              sekali lagi, selamat ultah ke-23 ya! wish you all the best on your special day,
+               enjoy your birthday.
+            </p>
+          </div>
+
+          <footer class="letter__signature">
+            <span>dengan sepenuh hati,</span>
+            <strong>Fauzi Ega</strong>
+          </footer>
+
+          <div class="letter__stamp" aria-hidden="true">
+            <span>29</span>
+            <span>DES</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="closing" aria-labelledby="closingTitle">
+        <div class="closing__index" aria-hidden="true">04</div>
+        <div class="closing__content reveal">
+          <p class="eyebrow eyebrow--light">Satu kalimat terakhir</p>
+          <h2 id="closingTitle">
+            Semoga harimu selalu dipenuhi <em>kebahagiaan.</em>
+          </h2>
+          <p>Selamat bertambah usia, Riri.</p>
+          <a class="button button--light" href="#hero">
+            <span>Baca dari awal</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" />
+            </svg>
+          </a>
+        </div>
+        <div class="closing__date" aria-hidden="true">29 · 12</div>
+      </section>
+    </main>
+
+    <audio id="bgMusic" loop preload="none">
+      <source
+        src="shapeofmyheart.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <noscript>
+      <div class="noscript">
+        Aktifkan JavaScript untuk membuka pengalaman ini. Suratnya tetap dibuat
+        khusus untuk Riri.
+      </div>
+    </noscript>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
